@@ -36,16 +36,16 @@
   "sha256": "41e7a2a9b3db4dd3d0f4ca3b56316469e0cafee74ce3b510da13ae999f3f98d4"
  },
  {
-  "file": "SettingVH_Red12_17.apk",
+  "file": "NX819J_A17_17.0.020.000.2611181453.apk",
   "sdk": 37,
   "ma": 170000,
-  "ban": "17.0.020.000.2609121707",
-  "mb": 184,
+  "ban": "17.0.020.000.2611181453",
+  "mb": 267,
   "ky": "85fe217eaf539fc32bdf12d74d432c348b0bd0fddffd0ba79e89889b195bb19b",
-  "thu_muc": "settings\/SettingVH_Red12_17",
-  "phan": 5,
-  "byte": 192844717,
-  "sha256": "27c0730310427156aef80fc70579b4303d31d0fdecd6a48405e2d5089e8c7194"
+  "thu_muc": "settings\/NX819J_A17_17.0.020.000.2611181453",
+  "phan": 18,
+  "byte": 280388875,
+  "sha256": "1887bfbb7311eeb6655bb8c338d907f3c80432d4befa449958f72e6bf87e6e72"
  },
  {
   "file": "NX809J_A16_16.5.000.2610191704.apk",
