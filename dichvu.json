@@ -1,1 +1,51 @@
-{"bat": true, "url": "https://thegioiphone-webhook.onrender.com/api/tgp", "gia_goc": 150000, "gia": 120000, "ngay": 180, "zalo": "0965888979", "mien_phi": ["baohanh"]}
+{
+ "bat": true,
+ "url": "https://thegioiphone-webhook.onrender.com/api/tgp",
+ "gia_goc": 150000,
+ "gia": 120000,
+ "ngay": 180,
+ "zalo": "0965888979",
+ "mien_phi": [
+  "baohanh"
+ ],
+ "dich_vu": {
+  "bat": true,
+  "chay": "Nhận sửa chữa, vệ sinh và thay keo tản nhiệt gaming phone  •  Thu cũ đổi mới  •  Order linh kiện máy xách tay  •  Tìm máy theo yêu cầu  •  Bấm vào đây để hỏi giá",
+  "goi": "0965888979",
+  "nhom_zalo": "",
+  "nhom": [
+   {
+    "ten": "Sửa chữa, bảo dưỡng",
+    "ds": [
+     {
+      "ten": "Sửa chữa điện thoại"
+     },
+     {
+      "ten": "Thay keo tản nhiệt",
+      "ghi": "Gaming phone nóng, tụt FPS"
+     },
+     {
+      "ten": "Vệ sinh tản nhiệt",
+      "ghi": "Quạt, khe gió gaming phone"
+     }
+    ]
+   },
+   {
+    "ten": "Máy và linh kiện",
+    "ds": [
+     {
+      "ten": "Thu cũ đổi mới"
+     },
+     {
+      "ten": "Order linh kiện",
+      "ghi": "Cho máy xách tay"
+     },
+     {
+      "ten": "Tìm máy hộ",
+      "ghi": "Theo yêu cầu của bạn"
+     }
+    ]
+   }
+  ]
+ }
+}
