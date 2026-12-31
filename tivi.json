@@ -1,0 +1,32 @@
+[
+ {
+  "goi": "com.techgenius.tvoslauncher",
+  "ten": "tvOS Launcher",
+  "ghi": "Màn hình chính mới kiểu Apple TV, có tiếng Việt",
+  "ban": "2.5.0",
+  "mb": 7,
+  "man": ".MainActivity",
+  "sdk": 23,
+  "ky": "34353c4376b1f0c0576d22335169d92082d170061a13e9bc8637c5ac8140a59f",
+  "trang": "https://github.com/techgenius1/tvOS-Launcher",
+  "url": {
+   "": "https://github.com/techgenius1/tvOS-Launcher/releases/download/v2.5.0/tvOS-Launcher-v2.5.0.apk"
+  }
+ },
+ {
+  "goi": "org.smarttube.stable",
+  "ten": "SmartTube",
+  "ghi": "Xem YouTube không quảng cáo, không phải của Google",
+  "ban": "33.07",
+  "mb": 27,
+  "sdk": 21,
+  "ky": "109735aa24fe85e2e1623ebb3b1ecc4bf4263f4c6374e4411d646bfa2eda482a",
+  "trang": "https://github.com/yuliskov/SmartTube",
+  "url": {
+   "": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_universal.apk",
+   "arm64-v8a": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_arm64-v8a.apk",
+   "armeabi-v7a": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_armeabi-v7a.apk",
+   "x86": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_x86.apk"
+  }
+ }
+]
