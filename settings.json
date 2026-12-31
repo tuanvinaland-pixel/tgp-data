@@ -1,0 +1,122 @@
+[
+ {
+  "file": "red9.5.15.apk",
+  "sdk": 34,
+  "ma": 140000,
+  "ban": "14.5.000.000.2411290929",
+  "mb": 113,
+  "ky": "81cd58da1f975ed863319c8e42b7dd22d9bf3ac31f9caedb68e679b75ba80215",
+  "thu_muc": "settings/red9.5.15",
+  "phan": 3,
+  "byte": 118672677,
+  "sha256": "c807a6e7f6e6d2017f43f85d7c59445bc5f177678c07da0f2ab7fc4135a4331a"
+ },
+ {
+  "file": "Red915_10.0.7_GL.apk",
+  "sdk": 35,
+  "ma": 150000,
+  "ban": "15.0.020.000.2512022007",
+  "mb": 125,
+  "ky": "81cd58da1f975ed863319c8e42b7dd22d9bf3ac31f9caedb68e679b75ba80215",
+  "thu_muc": "settings/Red915_10.0.7_GL",
+  "phan": 3,
+  "byte": 131036210,
+  "sha256": "4dceb792e6441d008f3e7dee5e21dcb92cf7fe8a0239a5b970b6e66057f9ef44"
+ },
+ {
+  "file": "Red_9Pro_16.apk",
+  "sdk": 36,
+  "ma": 160000,
+  "ban": "16.5.000.2605191958",
+  "mb": 165,
+  "ky": "81cd58da1f975ed863319c8e42b7dd22d9bf3ac31f9caedb68e679b75ba80215",
+  "thu_muc": "settings/Red_9Pro_16",
+  "phan": 4,
+  "byte": 173234678,
+  "sha256": "41e7a2a9b3db4dd3d0f4ca3b56316469e0cafee74ce3b510da13ae999f3f98d4"
+ },
+ {
+  "file": "SettingVH_Red12_17.apk",
+  "sdk": 37,
+  "ma": 170000,
+  "ban": "17.0.020.000.2609121707",
+  "mb": 184,
+  "ky": "85fe217eaf539fc32bdf12d74d432c348b0bd0fddffd0ba79e89889b195bb19b",
+  "thu_muc": "settings/SettingVH_Red12_17",
+  "phan": 5,
+  "byte": 192844717,
+  "sha256": "27c0730310427156aef80fc70579b4303d31d0fdecd6a48405e2d5089e8c7194"
+ },
+ {
+  "file": "Red_11s_Pro_16.apk",
+  "sdk": 36,
+  "ma": 160000,
+  "ban": "16.0.000.2509161021",
+  "mb": 220,
+  "ky": "b8d7a192798225d729378c636622eb7e25257437bde51c0787d2a1319672bb8e",
+  "thu_muc": "settings/Red_11s_Pro_16",
+  "phan": 5,
+  "byte": 230737137,
+  "sha256": "a174fcbeb32b531edbca3589f91f8993e98b8f40aac09e1acec8fd36541169a6"
+ },
+ {
+  "file": "Seting8sPro13.apk",
+  "sdk": 33,
+  "ma": 130000,
+  "ban": "13.5.020.000.2307250943",
+  "mb": 125,
+  "ky": "bd94126d9ac1a4e5f1017b70f0414c040ab7800c781e60ae452a33c71080cde6",
+  "thu_muc": "settings/Seting8sPro13",
+  "phan": 3,
+  "byte": 131003234,
+  "sha256": "043639db1243759b07cb55d25d88287138afbdd7e9c292d04aea514ec31631ba"
+ },
+ {
+  "file": "Red_10s_Pro_15.apk",
+  "sdk": 34,
+  "ma": 140000,
+  "ban": "14.5.000.000.2502071608",
+  "mb": 114,
+  "ky": "bd94126d9ac1a4e5f1017b70f0414c040ab7800c781e60ae452a33c71080cde6",
+  "thu_muc": "settings/Red_10s_Pro_15",
+  "phan": 3,
+  "byte": 119127085,
+  "sha256": "a320babfeaae0c0ae4787f7e3f9fbb3fd9e0bfb4b144c5bb9bf610575d07bd4f"
+ },
+ {
+  "file": "Seting8sPro15.apk",
+  "sdk": 35,
+  "ma": 150000,
+  "ban": "15.5.010.000.2505081918",
+  "mb": 136,
+  "ky": "bd94126d9ac1a4e5f1017b70f0414c040ab7800c781e60ae452a33c71080cde6",
+  "thu_muc": "settings/Seting8sPro15",
+  "phan": 4,
+  "byte": 142159597,
+  "sha256": "f2b4998a629085447fc5dc66ff109d16372d03da52b51da6d1fd71b3f6784daf"
+ },
+ {
+  "file": "Red_Astra_1_16.apk",
+  "sdk": 35,
+  "ma": 150000,
+  "ban": "15.5.050.000.2512161706",
+  "mb": 142,
+  "ky": "db4e3ab7c2f3c77e236eb1ced7f808158c7426013f6622094bee0e820ca051ce",
+  "thu_muc": "settings/Red_Astra_1_16",
+  "phan": 4,
+  "byte": 149180477,
+  "sha256": "bbb89176ce19775fb21b40cbd81467374a346abe98fb77f3b82d43058ecc1eca"
+ },
+ {
+  "file": "Red_10sPro_16.apk",
+  "sdk": 36,
+  "ma": 160000,
+  "ban": "16.0.000.2601192039",
+  "mb": 160,
+  "ky": "db4e3ab7c2f3c77e236eb1ced7f808158c7426013f6622094bee0e820ca051ce",
+  "thu_muc": "settings/Red_10sPro_16",
+  "phan": 4,
+  "byte": 168072124,
+  "sha256": "f305e26b18967147ec0958c4a702318ff4addc0babba6eacbbe216585a3cb2b9"
+ }
+]
