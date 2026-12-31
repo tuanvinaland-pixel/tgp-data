@@ -15,4 +15,4 @@ Mỗi nhóm máy và mỗi đời Android chỉ giữ một bản mới nhất. 
 | Red_10s_Pro_15.apk | 14 | 14.5.000.000.2502071608 | 114 MB | `bd94126d` |
 | Seting8sPro15.apk | 15 | 15.5.010.000.2505081918 | 136 MB | `bd94126d` |
 | Red_Astra_1_16.apk | 15 | 15.5.050.000.2512161706 | 142 MB | `db4e3ab7` |
-| Red_10sPro_16.apk | 16 | 16.0.000.2601192039 | 160 MB | `db4e3ab7` |
+| Red_10sPro_16.5.apk | 16 | 16.5.000.2609041836 | 168 MB | `db4e3ab7` |

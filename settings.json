@@ -108,15 +108,15 @@
   "sha256": "bbb89176ce19775fb21b40cbd81467374a346abe98fb77f3b82d43058ecc1eca"
  },
  {
-  "file": "Red_10sPro_16.apk",
+  "file": "Red_10sPro_16.5.apk",
   "sdk": 36,
   "ma": 160000,
-  "ban": "16.0.000.2601192039",
-  "mb": 160,
+  "ban": "16.5.000.2609041836",
+  "mb": 168,
   "ky": "db4e3ab7c2f3c77e236eb1ced7f808158c7426013f6622094bee0e820ca051ce",
-  "thu_muc": "settings/Red_10sPro_16",
+  "thu_muc": "settings/Red_10sPro_16.5",
   "phan": 4,
-  "byte": 168072124,
-  "sha256": "f305e26b18967147ec0958c4a702318ff4addc0babba6eacbbe216585a3cb2b9"
+  "byte": 176133166,
+  "sha256": "92f1a8ce34fb6f37b6dee205066d18d81468527c3d0a0f2a673e0aaf699db9cc"
  }
 ]
