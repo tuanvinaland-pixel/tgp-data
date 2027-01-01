@@ -10,7 +10,7 @@
  ],
  "dich_vu": {
   "bat": true,
-  "chay": "Nhận sửa chữa, vệ sinh và thay keo tản nhiệt gaming phone  •  Thu cũ đổi mới  •  Order linh kiện máy xách tay  •  Tìm máy theo yêu cầu  •  Bấm vào đây để hỏi giá",
+  "chay": "Nhận sửa chữa, vệ sinh và bảo dưỡng gaming phone  •  Thu cũ đổi mới  •  Order linh kiện máy xách tay  •  Tìm máy theo yêu cầu  •  Bấm vào đây để hỏi giá",
   "goi": "0965888979",
   "nhom_zalo": "",
   "nhom": [
@@ -46,6 +46,15 @@
      }
     ]
    }
-  ]
- }
+  ],
+  "noi_bat": {
+   "ten": "Sửa chữa, vệ sinh và bảo dưỡng gaming phone",
+   "gia": "150.000 – 250.000đ / lần",
+   "ghi": "Giá tùy có thay keo tản nhiệt hay không."
+  },
+  "dia_chi": "86A đường N1, Phường Thới Hòa, TP. Hồ Chí Minh",
+  "ban_do": "",
+  "gui": ""
+ },
+ "ban_goi": true
 }
