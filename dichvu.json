@@ -4,6 +4,8 @@
  "gia_goc": 150000,
  "gia": 120000,
  "ngay": 180,
+ "ngay_goi": 0,
+ "gia_goi": {"VH": {"gia": 100000, "tho": 65000}, "SP": {"gia": 20000, "tho": 13000}},
  "zalo": "0965888979",
  "mien_phi": [
   "baohanh"
