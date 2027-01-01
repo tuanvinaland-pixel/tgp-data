@@ -1,11 +1,10 @@
 {
  "bat": true,
  "url": "https://thegioiphone-webhook.onrender.com/api/tgp",
- "gia_goc": 150000,
- "gia": 120000,
+ "gia_goc": 180000,
+ "gia": 150000,
  "ngay": 180,
- "ngay_goi": 0,
- "gia_goi": {"VH": {"gia": 100000, "tho": 65000}, "SP": {"gia": 20000, "tho": 13000}},
+ "ngay_goi": 180,
  "zalo": "0965888979",
  "mien_phi": [
   "baohanh"
